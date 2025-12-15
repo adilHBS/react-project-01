@@ -11,7 +11,7 @@ function Header() {
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
-            <button className="bg-amber-300 p-4 text-white w-lg text-3xl"> login</button>
+            <button className="bg-amber-300 p-4 text-white w-lg text-3xl rounded-full"> login</button>
         </header>
     );
 }
