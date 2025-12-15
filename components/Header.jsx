@@ -1,7 +1,9 @@
+import Logo from '../src/assets/react.svg'
 function Header() {
     return (
         <header className="header flex justify-between p-4 bg-blue-500 text-white  text-center items-center">
-            <h1>Welcome to My Website</h1>
+           
+            <img src={Logo} alt="" />
             <nav className="">
                 <ul className="flex gap-4 ">
                     <li><a href="#home">Home</a></li>
@@ -9,7 +11,7 @@ function Header() {
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
-            <button className="bg-amber-300 p-4 text-white w-lg"> login</button>
+            <button className="bg-amber-300 p-4 text-white w-lg text-3xl"> login</button>
         </header>
     );
 }
